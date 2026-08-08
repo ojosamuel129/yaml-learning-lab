@@ -1,0 +1,4 @@
+#Created a lesson2.yaml file to store user information
+person:
+  name: Samuel
+  role: Cloud Engineer

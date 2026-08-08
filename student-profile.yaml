@@ -1,0 +1,42 @@
+default_profile: &default
+  role: Student
+  country: United Kingdom
+  active: true
+  score: 95.5
+
+name: Samuel
+role: Cloud Engineer
+country: United Kingdom
+city: Manchester
+
+skills:
+  - Azure
+  - Docker
+  - Kubernetes
+
+hobbies:
+  - Coding
+  - Reading
+
+address:
+  street: 12 Cloud Way
+  city: Manchester
+  country: United Kingdom
+
+bio_literal: |
+  I enjoy learning Azure.
+  I build cloud solutions.
+  I teach DevOps.
+
+bio_folded: >
+  I enjoy learning Azure.
+  I build cloud solutions.
+  I teach DevOps.
+
+user1:
+  <<: *default
+  name: Sarah
+
+user2:
+  <<: *default
+  name: David

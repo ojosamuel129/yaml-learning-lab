@@ -1,0 +1,13 @@
+defaults: &default
+  country: United Kingdom
+  role: Student
+
+student1:
+  <<: *default
+  name: Samuel
+
+student2:
+  <<: *default
+  name: Sarah
+---
+name: Third Document Stream

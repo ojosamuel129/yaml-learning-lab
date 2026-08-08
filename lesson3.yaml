@@ -1,0 +1,5 @@
+#Created a lesson2.yaml file to store user information
+person:
+  name: Samuel
+  age: 30
+  country: United Kingdom
